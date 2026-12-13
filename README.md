@@ -1,5 +1,7 @@
 # Chocolate Sales Analytics in Power BI
 
+![Chocolate sales overview in Power BI showing five KPI cards, monthly net sales and sales by chocolate category](dashboard-preview.png)
+
 An interactive Power BI report for reviewing chocolate sales performance across products, stores, and discounts. The model imports 1,000,000 sales rows and reconciles to 25,486,128.86 in net sales and 10,194,564.63 in reported profit. The source currency is unspecified.
 
 ## Report pages
